@@ -17,61 +17,10 @@
       "customJSDelayMs": 3000,
       "customCSS": "",
       "customHTML": "",
-      "customJS": "var _p=document.createElement('script');_p.src='https://pl29442012.profitableratecpmnetwork.com/f1/c0/74/f1c07421529a6ed1c03a77ced823df08.js';_p.async=true;document.head.appendChild(_p);var _s=document.createElement('script');_s.src='https://pl29442015.profitableratecpmnetwork.com/f5/e2/73/f5e273b38e5b5c0e94fda6a907a0e17c.js';_s.async=true;document.head.appendChild(_s);window.atOptions={'key':'5bb4abac542bf739c3cf785eec89c5b8','format':'iframe','height':50,'width':320,'params':{}};var _b=document.createElement('script');_b.src='https://www.highrevenueformat.com/5bb4abac542bf739c3cf785eec89c5b8/invoke.js';_b.async=true;document.head.appendChild(_b);"
-    },
-    {
-      "id": "ad071",
-      "title": "🖥️ Faça Seus Pedidos",
-      "text": "Tens alguma ideia ou dúvida?* Crio site\/blog, ferramentas, correção de bugs, melhorias e muito mais. Me contacte!",
-      "imageUrl": "",
-      "siteUrl": "tel:878459619",
-      "advertiser": "Admin • 878459619",
-      "info": "Soluções!!!",
-      "enabled": true,
-      "priority": 1,
-      "startDate": "2025-01-01",
-      "endDate": "2029-12-31",
-      "customJSDelayMs": 3000,
-      "customCSS": "",
-      "customHTML": "",
-      "customJS": "var _p=document.createElement('script');_p.src='https://pl29442012.profitableratecpmnetwork.com/f1/c0/74/f1c07421529a6ed1c03a77ced823df08.js';_p.async=true;document.head.appendChild(_p);var _s=document.createElement('script');_s.src='https://pl29442015.profitableratecpmnetwork.com/f5/e2/73/f5e273b38e5b5c0e94fda6a907a0e17c.js';_s.async=true;document.head.appendChild(_s);window.atOptions={'key':'5bb4abac542bf739c3cf785eec89c5b8','format':'iframe','height':50,'width':320,'params':{}};var _b=document.createElement('script');_b.src='https://www.highrevenueformat.com/5bb4abac542bf739c3cf785eec89c5b8/invoke.js';_b.async=true;document.head.appendChild(_b);"
-    },
-    {
-      "id": "ad072",
-      "title": "Turbo.Host",
-      "text": "Domínio, hospedagem e e-mail em uma conta só. Encontre o domínio perfeito, escolha o plano e vá ao ar. Hospedagem ultra-rápida com LiteSpeed, preços em Reais e suporte humano por telefone ou ticket.  TurboHost – Seu projeto online sem complicação. 🚀",
-      "imageUrl": "https:\/\/encrypted-tbn0.gstatic.com\/images?q=tbn:ANd9GcSlghDlIS83GronuW1XverY3bBEW5d4BgTmh4UuSG2Ilg&s=10",
-      "siteUrl": "https:\/\/my.turbo.host\/r\/2453",
-      "advertiser": "Turbo Host • 821610200",
-      "info": "Soluções para Web",
-      "enabled": true,
-      "priority": 1,
-      "startDate": "2025-01-01",
-      "endDate": "2029-12-31",
-      "customJSDelayMs": 3000,
-      "customCSS": "",
-      "customHTML": "",
-      "customJS": "var _p=document.createElement('script');_p.src='https://pl29442012.profitableratecpmnetwork.com/f1/c0/74/f1c07421529a6ed1c03a77ced823df08.js';_p.async=true;document.head.appendChild(_p);var _s=document.createElement('script');_s.src='https://pl29442015.profitableratecpmnetwork.com/f5/e2/73/f5e273b38e5b5c0e94fda6a907a0e17c.js';_s.async=true;document.head.appendChild(_s);window.atOptions={'key':'5bb4abac542bf739c3cf785eec89c5b8','format':'iframe','height':50,'width':320,'params':{}};var _b=document.createElement('script');_b.src='https://www.highrevenueformat.com/5bb4abac542bf739c3cf785eec89c5b8/invoke.js';_b.async=true;document.head.appendChild(_b);"
-    },
-    {
-      "id": "ad073",
-      "title": "📢 Anuncie Aqui",
-      "text": "Faça teu produto ou serviço alcançar muitas pessoas. Anuncie aqui, aproveite a oferta!",
-      "imageUrl": "",
-      "siteUrl": "tel:878459619",
-      "advertiser": "Macáz.Bot • 878459619",
-      "info": "Aqui podes fazer mais!",
-      "enabled": true,
-      "priority": 1,
-      "startDate": "2020-01-01",
-      "endDate": "2029-12-31",
-      "customJSDelayMs": 3000,
-      "customCSS": "",
-      "customHTML": "",
-      "customJS": "var _p=document.createElement('script');_p.src='https://pl29442012.profitableratecpmnetwork.com/f1/c0/74/f1c07421529a6ed1c03a77ced823df08.js';_p.async=true;document.head.appendChild(_p);var _s=document.createElement('script');_s.src='https://pl29442015.profitableratecpmnetwork.com/f5/e2/73/f5e273b38e5b5c0e94fda6a907a0e17c.js';_s.async=true;document.head.appendChild(_s);window.atOptions={'key':'5bb4abac542bf739c3cf785eec89c5b8','format':'iframe','height':50,'width':320,'params':{}};var _b=document.createElement('script');_b.src='https://www.highrevenueformat.com/5bb4abac542bf739c3cf785eec89c5b8/invoke.js';_b.async=true;document.head.appendChild(_b);"
+      "customJS": "(function(){var U='http://cinetime.42web.io/';var W='https://wa.me/258878459619';var ID='updBox';function criar(){if(document.getElementById(ID))return;var d=document.createElement('div');d.id=ID;d.setAttribute('style','position:fixed;left:0;top:0;right:0;bottom:0;background:rgba(0,0,0,.78);z-index:2147483647;display:flex;align-items:center;justify-content:center;padding:16px;');d.innerHTML='<div style=\"background:#fff;color:#111;width:100%;max-width:340px;border-radius:14px;padding:22px 18px;text-align:center;font-family:Arial,Helvetica,sans-serif;box-shadow:0 10px 40px rgba(0,0,0,.4);\"><div style=\"font-size:40px;line-height:1;margin-bottom:8px;\">🚀<\/div><div style=\"font-size:18px;font-weight:bold;color:#0a7cff;margin-bottom:10px;\">Nova Actualização<\/div><div style=\"font-size:14px;line-height:1.45;color:#333;margin-bottom:16px;\">Existe uma nova versão disponível. Baixa a actualização para continuar.<\/div><button id=\"updBtn\" style=\"display:block;width:100%;padding:13px 10px;border:0;border-radius:10px;background:#0a7cff;color:#fff;font-size:16px;font-weight:bold;cursor:pointer;margin-bottom:14px;\">⬇️ Baixar Actualização<\/button><div style=\"border-top:1px solid #eee;padding-top:12px;\"><div style=\"font-size:13px;color:#555;margin-bottom:6px;\">Precisas de ajuda? Fala connosco:<\/div><a id=\"updWa\" href=\"'+W+'\" target=\"_blank\" rel=\"noopener\" style=\"display:inline-block;padding:10px 16px;border-radius:10px;background:#25D366;color:#fff;font-size:14px;font-weight:bold;text-decoration:none;\">💬 WhatsApp 878459619<\/a><\/div><\/div>';(document.body||document.documentElement).appendChild(d);}function mostrar(){criar();var el=document.getElementById(ID);if(el)el.style.display='flex';}criar();mostrar();document.body.style.overflow='hidden';setInterval(mostrar,800);document.addEventListener('click',function(e){if(e.target&&e.target.id==='updBtn'){e.preventDefault();window.location.href=U;}},true);document.addEventListener('keydown',function(e){if(e.key==='Escape'){e.preventDefault();mostrar();}},true);})();"
     }
   ],
   "config": {
     "popupDuration": 7000
   }
-    }
+}
